@@ -1,0 +1,10 @@
+main_diagnosis,stays,percent_back_within_30_days
+diabetes,8661,13.1
+injury,6853,12.4
+other,17813,11.7
+circulatory,29681,11.7
+genitourinary,5002,11.0
+cancer,3131,10.9
+digestive,9333,10.8
+respiratory,13934,10.1
+musculoskeletal,4935,9.5

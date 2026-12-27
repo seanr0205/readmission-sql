@@ -1,0 +1,4 @@
+model,auc,low,high
+prior hospital stays only,0.61,0.598,0.624
+logistic regression,0.655,0.642,0.667
+boosted trees,0.664,0.652,0.676
